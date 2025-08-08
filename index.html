@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Radio Oasis Mananara</title>
+<link rel="shortcut icon" href="./one-air.png">
+<link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+<header>
+  <h1>Radio Oasis Mananara - 106.4FM</h1>
+  <nav>
+    <a href="#live">En Direct</a>
+    <a href="#programmes">Programmes</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="live" class="hero">
+    <em>...fa, indro, nisy anjely iray koa nanidina teo afovoan'ny lanitra. Apokalipsy 14:6</em>
+    <br>
+  <h2>🔴En direct maintenant</h2>
+  <p>Écoutez notre radio où que vous soyez !</p>
+</section>
+
+<section id="programmes" class="section">
+  <h2>✤Nos Programmes et heures de live</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Matin 6h - 8h</h3>
+      <p>Mofonaina - Lesona Sekoly Sabata</p>
+      <p>Teny fikasana - 
+        Hafatra Anjely telo</p>
+        <p>Flash-science</p>
+      <p></p>
+    </div>
+    <div class="card">
+      <h3>Matin 11h - 13h</h3>
+      <p>Velomin'ny teniny - Toriteny - Filazana.</p>
+      <p>Hira fiderana - Hotsakotsakoina</p>
+    </div>
+    <div class="card">
+      <h3>Soire 15h - 17h</h3>
+      <p>Fanjary Magazine - Shalom</p>
+      <p>Velomin'ny teny ho an'ny ankizy</p>
+    </div>
+    <div class="card">
+      <h3>Nuit 19h - 21h</h3>
+      <p>Vavaka 777 - Vaovao - Teny fikasana</p>
+      <p>AWR - Dix commandement</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>📞 034 81 804 80</p>
+  <p>📨 oasismananara@gmail.com</p>
+  <p>📍 Antanambao, Mananara avaratra - 511</p>
+</section>
+</main>
+
+<footer>
+  &copy; 2025 Énergie FM — Tous droits réservés
+</footer>
+
+<!-- Lecteur audio fixe -->
+<!-- Lecteur audio fixe stylé -->
+<div class="audio-player">
+  <img src="./logo-oasis.png" alt="Logo Radio" class="player-logo" />
+  <button id="playBtn" aria-label="Lecture/Pause">▶</button>
+  <div class="track-details">
+    <strong id="trackTitle">Radio Oasis Mananara</strong>
+    <div class="progress-bar">
+      <div class="progress" id="progress"></div>
+    </div>
+  </div>
+  <audio id="audio" preload="none">
+    <source src="https://uk6freenew.listen2myradio.com/live.mp3?typeportmount=s1_23909_stream_670743275" type="audio/mpeg" />
+  </audio>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
